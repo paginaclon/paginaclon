@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoja de Vida - Oscar Oviedo</title>
+  <style>
+    :root {
+      --bg: #f5ebe6;
+      --panel: #fff6f2;
+      --accent: #c39a88;
+      --accent-dk: #a67257;
+      --text: #3d2c2a;
+      --muted: #7b6a65;
+      --border: rgba(61, 44, 42, 0.12);
+      font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #f8f0eb 0%, #f2e5dd 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 32px;
+    }
+
+    .container {
+      width: min(1000px, 100%);
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--panel);
+      border-radius: 26px;
+      box-shadow: 0 18px 50px rgba(0,0,0,.08);
+      overflow: hidden;
+    }
+
+    .sidebar {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      justify-content: flex-start;
+    }
+
+    .profile-image {
+      width: 100%;
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .profile-image img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+      height: 340px;
+    }
+
+    .header {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .name {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin: 0;
+    }
+
+    .subheading {
+      color: var(--accent-dk);
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .section {
+      background: white;
+      border-radius: 22px;
+      padding: 18px 20px;
+      box-shadow: inset 0 0 0 1px rgba(0,0,0,.03);
+    }
+
+    .section h2 {
+      margin: 0 0 14px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+    }
+
+    .section p,
+    .section li,
+    .section dd {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.65;
+      font-size: 0.92rem;
+    }
+
+    .list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+    }
+
+    .list li {
+      display: flex;
+      align-items: start;
+      gap: 12px;
+    }
+
+    .icon {
+      min-width: 22px;
+      color: var(--accent);
+      margin-top: 2px;
+      font-size: 1.1rem;
+    }
+
+    .contact-item {
+      display: grid;
+      gap: 6px;
+    }
+
+    .contact-item span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .main {
+      padding: 28px 28px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .experience,
+    .education {
+      display: grid;
+      gap: 16px;
+    }
+
+    .job,
+    .degree {
+      border-radius: 20px;
+      padding: 18px 20px;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,.04);
+    }
+
+    .job-title,
+    .degree-title {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .job-company,
+    .degree-subtitle {
+      margin: 0;
+      color: var(--accent-dk);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .job-dates,
+    .degree-dates {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 0.87rem;
+    }
+
+    .job-details,
+    .degree-details {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .stat {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px;
+      border-radius: 18px;
+      background: #f7ebe7;
+      color: var(--text);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-image img {
+        height: 360px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <aside class="card sidebar">
+      <div class="profile-image">
+        <img src="https://e.plataformaintegra.net/cavirey/img/fotos/mat/6340_139_10.jpeg" alt="Foto de Oscar Oviedo">
+      </div>
+      <div class="header">
+        <h1 class="name">Oscar Oviedo</h1>
+        <p class="subheading">Programacion de software</p>
+      </div>
+
+      <section class="section">
+        <h2>Perfil Profesional</h2>
+        <p>Joven desarrollador con 15 anios, apasionado por la programacion de software y el disenio de soluciones web. Busca potenciar sus habilidades en desarrollo de aplicaciones y colaboracion en proyectos tecnicos.</p>
+      </section>
+
+      <section class="section">
+        <h2>Informacion</h2>
+        <div class="list">
+          <div class="contact-item">
+            <strong>Edad</strong>
+            <span>15 anios</span>
+          </div>
+          <div class="contact-item">
+            <strong>Profesion</strong>
+            <span>Programacion de software</span>
+          </div>
+          <div class="contact-item">
+            <strong>Ubicacion</strong>
+            <span>Piedecuesta, Colombia</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Idiomas</h2>
+        <ul class="list">
+          <li><span>Espaniol - Nativo</span></li>
+          <li><span>Ingles - Basico</span></li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Habilidades</h2>
+        <ul class="list">
+          <li><span>Programacion en Python y JavaScript</span></li>
+          <li><span>HTML, CSS y disenio de interfaces</span></li>
+          <li><span>Resolucion de problemas y trabajo en equipo</span></li>
+          <li><span>Gestion de proyectos y aprendizaje rapido</span></li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Intereses</h2>
+        <ul class="list">
+          <li><span>Tecnologia e innovacion</span></li>
+          <li><span>Videojuegos y aplicaciones moviles</span></li>
+          <li><span>Robotica y automatizacion</span></li>
+          <li><span>Creacion de proyectos digitales</span></li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Contacto</h2>
+        <div class="contact-item">
+          <span>Telefono: +57 322 289 7497</span>
+          <span>Email: oscaroviedo0422@email.com</span>
+          <span>LinkedIn: linkedin.com/in/oscaroviedo
+        0422</span>
+        </div>
+      </section>
+    </aside>
+
+    <main class="card main">
+      <div class="stat">
+        <span>Construyendo soluciones de software desde la escuela</span>
+      </div>
+
+      <section class="experience section">
+        <h2>Experiencia Profesional</h2>
+
+        <article class="job">
+          <h3 class="job-title">Participante en proyecto estudiantil</h3>
+          <p class="job-company">Instituto de Tecnologia / 01/2026 - 06/2026</p>
+          <p class="job-dates">Desarrollo de una aplicacion web de gestion de tareas para el colegio.</p>
+          <p class="job-details">Colabor en la creacin de pantallas, pruebas funcionales y documentacin tcnica. Aprendi a usar control de versiones y buenas prcticas de desarrollo.</p>
+        </article>
+
+        <article class="job">
+          <h3 class="job-title">Asistente en club de programacion</h3>
+          <p class="job-company">Club de Tecnologias / 03/2025 - 12/2025</p>
+          <p class="job-dates">Apoyo en talleres de programacion y desarrollo de prototipos interactivos.</p>
+          <p class="job-details">Dise ejercicios de lgica, dise interfaces simples y present resultados ante compaeros. Fortaleci su capacidad de comunicacion tcnica.</p>
+        </article>
+      </section>
+
+      <section class="education section">
+        <h2>Formacion</h2>
+
+        <article class="degree">
+          <h3 class="degree-title">Cursos de programacion en linea</h3>
+          <p class="degree-subtitle">Plataformas educativas / 2025</p>
+          <p class="degree-dates">Cursos de desarrollo web, Python basico y fundamentos de programacion.</p>
+          <p class="degree-details">Adquirio conocimientos practicos para crear aplicaciones web y trabajar con datos. Desarrollo pequenios proyectos personales para consolidar habilidades.</p>
+        </article>
+
+        <article class="degree">
+          <h3 class="degree-title">Estudiante de programacion</h3>
+          <p class="degree-subtitle">Educacion secundaria / 2021 - 2025</p>
+          <p class="degree-dates">Enfoque en matematicas, ciencias y tecnologia.</p>
+          <p class="degree-details">Participa en actividades escolares relacionadas con ciencias de la computacion y aplicacion de software en proyectos practicos.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
